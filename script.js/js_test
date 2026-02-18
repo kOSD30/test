@@ -1,0 +1,18 @@
+"use sctrict";
+
+// const clubName = 'NightBicht';
+// let documents = {
+//     age: 18,
+//     passport: true
+// }
+// console.log(clubName, documents)
+// const result = confirm('Are you here?'); команда для вывода вопроса 
+// 
+
+// const result = prompt('How old are you?', '');
+// console.log(result);
+
+const answers = [0];
+answers[0] = prompt('What is your name?');
+answers[1] = prompt('How old are you?')
+document.write(answers);
